@@ -20,7 +20,7 @@ A terminal chess game written in pure Python, with a Minimax AI (alpha-beta prun
 ## Getting started
 
 ```bash
-git clone https://github.com/<your-username>/chess-game.git
+git clone https://github.com/Moh970ed/chess-game.git
 cd chess-game
 python main.py
 ```
